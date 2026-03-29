@@ -1,0 +1,5 @@
+{
+  "name": "IELTS Speaking Mission: Hobbies",
+  "description": "A focused speaking practice app for IELTS students to record and submit their hobby-related responses.",
+  "requestFramePermissions": ["microphone"]
+}
